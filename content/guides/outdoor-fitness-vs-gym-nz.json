@@ -1,91 +1,102 @@
 {
   "slug": "outdoor-fitness-vs-gym-nz",
-  "short_title": "Outdoor Fitness vs Gym Membership",
+  "short_title": "Outdoor vs Gym Value",
   "title": "Outdoor Fitness vs Gym Membership in NZ — Why You Might Not Need Both",
-  "meta_desc": "Explore NZ's outdoor fitness options, compare real gym membership costs and contracts, and find out when a gym adds value—no hype, just facts.",
-  "intro": "New Zealand offers world‑class trails, beaches and parks that let you train for free, but the hidden costs and limits of outdoor‑only routines can add up. Let’s see where a gym actually saves you money and time.",
-  "updated": "November 2026",
+  "meta_desc": "Explore the real cost and practicality of outdoor fitness versus gym memberships in New Zealand, with price tables, contract details and expert tips.",
+  "intro": "New Zealand’s climate and scenery make outdoor workouts tempting, but they aren’t always cheaper or safer than a gym. Here’s a no‑fluff breakdown.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
       "heading": "The NZ Outdoor Fitness Landscape",
-      "body": "From the Southern Walkway in Wellington to the Otago Central Rail Trail, Kiwis can run, cycle, hike or join community bootcamps without paying a membership fee. Cities host free group runs (Auckland’s “City Run Club”), municipal fitness stations, and seasonal outdoor classes run by local councils."
+      "body": "From the Auckland waterfront tracks to the Queenstown mountain trails, most major centres have free or low‑cost options – public parks, community tracks and council‑run bootcamps. The downside? weather swings, limited equipment and variable safety standards."
     },
     {
-      "heading": "Cost of Going Outside",
+      "heading": "When Outdoor Workouts Shine",
       "list": [
-        "Running shoes: NZ$120‑$200 (one‑off)",
-        "Basic bike: NZ$800‑$1,500 (one‑off)",
-        "Cycling helmet: NZ$80‑$150",
-        "Free park workouts & council bootcamps",
-        "Paid specialty bootcamps (e.g., F45 Outdoor) ~ NZ$25 per session"
+        "Mild, dry seasons (late spring to early autumn) – natural motivation from scenery",
+        "Running or cycling on dedicated trails – zero membership fee",
+        "Free community bootcamps in Wellington, Christchurch and Hamilton (usually 30‑45 min, donation‑based)",
+        "Low equipment cost – a good pair of shoes and a bike can cover most cardio"
       ]
     },
     {
-      "heading": "Gym Membership Prices & Terms (2026)",
+      "heading": "Gym Memberships That Deliver Value",
+      "list": [
+        "Anytime Fitness – $19.95 /week (12‑month contract) or $24.95 /week month‑to‑month; 300+ NZ locations",
+        "Jetts – $19.95 /week (12‑month) or $29.95 /week month‑to‑month; 120+ locations nationwide",
+        "24/7 Fitness – $19.95 /week (12‑month) – 70+ clubs, 24‑hour access",
+        "Les Mills GYMS – $25 /week (12‑month) or $30 /week month‑to‑month; flagship clubs in Auckland, Wellington, Christchurch",
+        "F45 Training – $149 /month (12‑month) or $199 /month no contract; high‑intensity bootcamps in most major cities"
+      ],
+      "cta": {
+        "text": "Compare NZ gyms now",
+        "url": "/compare/",
+        "affiliate": false
+      }
+    },
+    {
+      "heading": "Price Comparison: Gym vs Outdoor Costs",
       "table": {
         "headers": [
-          "Gym",
-          "Weekly Price (No Contract)",
-          "Weekly Price (12‑Month Contract)",
-          "Minimum Term",
-          "Notable Locations"
+          "Option",
+          "Weekly Cost (NZ$)",
+          "Monthly Cost (NZ$)",
+          "Contract",
+          "Typical Locations"
         ],
         "rows": [
           [
+            "Public running/cycling (no gear)",
+            "0",
+            "0",
+            "None",
+            "Nationwide tracks & trails"
+          ],
+          [
+            "Community bootcamp (donation)",
+            "≈2",
+            "≈8",
+            "None",
+            "Wellington, Christchurch, Hamilton"
+          ],
+          [
             "Anytime Fitness",
-            "NZ$14.99",
-            "NZ$9.99",
-            "12 months",
-            "Auckland CBD, Christchurch Central, Dunedin North"
+            "19.95 (12‑mo)",
+            "≈86",
+            "12‑month",
+            "300+ NZ cities"
           ],
           [
-            "Les Mills",
-            "NZ$30.00",
-            "NZ$15.00",
-            "12 months",
-            "Auckland West, Hamilton, Queenstown"
+            "Jetts (no contract)",
+            "29.95",
+            "≈130",
+            "Month‑to‑month",
+            "120+ locations"
           ],
           [
-            "Snap Fitness",
-            "NZ$14.00",
-            "NZ$9.00",
-            "12 months",
-            "Wellington Central, Tauranga, Nelson"
+            "Les Mills GYMS",
+            "25 (12‑mo)",
+            "≈108",
+            "12‑month",
+            "Auckland, Wellington, Christchurch"
           ],
           [
-            "24/7 Fitness",
-            "NZ$12.95",
-            "NZ$9.95",
-            "12 months",
-            "Auckland North Shore, Christchurch Riccarton, Palmerston North"
-          ],
-          [
-            "F45 Training (indoor)",
-            "NZ$20 per class",
-            "NZ$199 monthly unlimited",
-            "No contract",
-            "Auckland Ponsonby, Wellington Te Aro, Christchurch Riccarton"
+            "F45 Training",
+            "149 (12‑mo)",
+            "≈646",
+            "12‑month",
+            "Major urban centres"
           ]
         ]
       }
     },
     {
-      "heading": "When a Gym Adds Real Value",
-      "list": [
-        "Strength training with calibrated equipment – impossible to replicate reliably outdoors.",
-        "Weather‑proof consistency during NZ’s rainy winter months.",
-        "Professional coaching for technique‑heavy sports (weightlifting, rowing, HIIT).",
-        "Access to group classes with certified instructors (e.g., Les Mills GRIT, F45).",
-        "Childcare facilities for parents who can’t bring kids to parks."
-      ]
-    },
-    {
-      "heading": "Hybrid Approach: Do You Need Both?",
-      "body": "If you love the freedom of a morning run on the Tamaki Drive but struggle with upper‑body strength, a part‑time gym membership can fill the gaps. Many gyms now offer “pay‑as‑you‑go” day passes (NZ$10‑$15) so you can keep the cost low while still accessing equipment when the weather turns.",
+      "heading": "Do You Need Both?",
+      "body": "If you thrive on variety, a low‑cost gym with 24‑hour access can fill the rainy‑day gaps that outdoor plans leave. If you’re disciplined and own reliable gear, the outdoors can replace a pricey membership entirely.",
       "cta": {
-        "text": "Compare NZ gyms and find the cheapest plan for your hybrid routine",
-        "url": "/compare/",
+        "text": "Find the best NZ gym for your lifestyle",
+        "url": "/gym/anytime-fitness/",
         "affiliate": false
       }
     }
