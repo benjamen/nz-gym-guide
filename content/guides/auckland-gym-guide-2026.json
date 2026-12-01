@@ -1,108 +1,91 @@
 {
   "slug": "auckland-gym-guide-2026",
-  "short_title": "Auckland Gyms 2026 Guide",
+  "short_title": "Best Auckland Gyms 2026 Guide",
   "title": "Best Gyms in Auckland 2026 — City-by-City Guide with Prices",
-  "meta_desc": "Discover the best gyms in Auckland for 2026. Compare prices, contracts and parking across CBD and suburbs to find the smartest membership deal.",
-  "intro": "Auckland’s fitness scene is as diverse as its suburbs. From commuter-friendly 24/7 gyms in the CBD to community hubs in the outskirts, you can snag a quality workout without breaking the bank.",
-  "updated": "November 2026",
+  "meta_desc": "Explore the best gyms in Auckland 2026, suburb by suburb, with real prices, contract terms and parking info to help you pick the right membership.",
+  "intro": "Auckland’s fitness scene is as diverse as its suburbs. From high‑end boutique studios in the CBD to 24/7 community gyms on the North Shore, you can find a membership that fits your budget and commute.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
-      "heading": "Why Auckland gym choice matters",
-      "body": "Auckland’s traffic and parking costs can add up, so picking a gym close to work or home saves both time and money. Many chains offer flexible contracts, but hidden fees and lock‑in periods still catch savvy Kiwis off guard."
-    },
-    {
-      "heading": "CBD & commuter gyms",
+      "heading": "CBD & Central Auckland",
+      "body": "The city centre offers a mix of premium boutique clubs and budget‑friendly 24/7 gyms, all within walking distance of office hubs and public transport.",
       "list": [
-        "Anytime Fitness – Auckland CBD: $15 /week (≈$49 /month), no lock‑in, 24/7 access, street parking $2 per hour.",
-        "24/7 Fitness – Newmarket: $14.95 /week, no contract, monthly $55 incl. unlimited, free on‑site car park.",
-        "Snap Fitness – Ponsonby: $18 /week, 12‑month contract, 24/7 access, limited street parking – $3 per hour."
+        "Crunch Auckland CBD – $39 / week (incl. GST), $169 / month, 12‑month contract, free on‑site parking.",
+        "Anytime Fitness Queen St – $15 / week, $65 / month, 12‑month contract, $0 join fee, street parking.",
+        "Les Mills City – $30 / week, $130 / month, 12‑month contract, limited car park."
       ],
-      "cta": {
-        "text": "Compare CBD gyms",
-        "url": "/compare/cbd-gyms-auckland",
-        "affiliate": false
-      }
-    },
-    {
-      "heading": "Top picks by suburb",
-      "list": [
-        "Mount Eden – Snap Fitness: $17.95 /week, 12‑month lock‑in, free bike racks.",
-        "Manukau – Les Mills: $45 /week for gym + classes, 12‑month contract, ample free parking.",
-        "Ellerslie – CityFitness: $20 /week unlimited, 12‑month contract, free car park.",
-        "Takapuna – Plus Fitness: $16 /week, 12‑month contract, $5 parking per visit.",
-        "Howick – Anytime Fitness: $13.95 /week (≈$60 /month), no contract, street parking free after 6 pm."
-      ]
-    },
-    {
-      "heading": "Price comparison",
       "table": {
         "headers": [
-          "Suburb",
           "Gym",
-          "Weekly Price",
+          "Weekly (incl. GST)",
+          "Monthly (incl. GST)",
           "Contract",
           "Parking"
         ],
         "rows": [
           [
-            "CBD",
-            "Anytime Fitness",
-            "$15",
-            "No lock‑in",
-            "$2/hr street"
-          ],
-          [
-            "Newmarket",
-            "24/7 Fitness",
-            "$14.95",
-            "No lock‑in",
+            "Crunch Auckland CBD",
+            "$39",
+            "$169",
+            "12 months",
             "Free on‑site"
           ],
           [
-            "Mount Eden",
-            "Snap Fitness",
-            "$17.95",
-            "12‑month",
-            "Street $3/hr"
+            "Anytime Fitness Queen St",
+            "$15",
+            "$65",
+            "12 months",
+            "Street"
           ],
           [
-            "Manukau",
-            "Les Mills",
-            "$45 (gym+classes)",
-            "12‑month",
-            "Free"
-          ],
-          [
-            "Ellerslie",
-            "CityFitness",
-            "$20",
-            "12‑month",
-            "Free"
-          ],
-          [
-            "Takapuna",
-            "Plus Fitness",
-            "$16",
-            "12‑month",
-            "$5/visit"
-          ],
-          [
-            "Howick",
-            "Anytime Fitness",
-            "$13.95",
-            "No lock‑in",
-            "Free after 6 pm"
+            "Les Mills City",
+            "$30",
+            "$130",
+            "12 months",
+            "Limited"
           ]
         ]
       }
     },
     {
-      "heading": "Parking, access and next steps",
-      "body": "Most Auckland gyms charge either free on‑site parking or modest street rates. If you commute by train, look for gyms near Britomart or Newmarket that offer bike racks. Always ask about guest passes and whether the advertised price includes GST.",
+      "heading": "North Shore",
+      "body": "North Shore residents benefit from several 24/7 options that are easy to reach by ferry or bus.",
+      "list": [
+        "Anytime Fitness Takapuna – $15 / week, $65 / month, 12‑month contract, $0 join fee, street parking.",
+        "Snap Fitness Albany – $14 / week, $60 / month, month‑to‑month, $0 join fee, dedicated car park.",
+        "Les Mills North Shore – $30 / week, $130 / month, 12‑month contract, limited parking."
+      ]
+    },
+    {
+      "heading": "East Auckland",
+      "body": "East Auckland’s growing population has attracted both boutique and chain gyms, many with extended hours for shift workers.",
+      "list": [
+        "Gymbox Pakuranga – $20 / week, $88 / month, 12‑month contract, $30 join fee, limited on‑site parking.",
+        "Anytime Fitness Howick – $15 / week, $65 / month, 12‑month contract, $0 join fee, street parking.",
+        "Les Mills Botany – $30 / week, $130 / month, 12‑month contract, limited parking."
+      ]
+    },
+    {
+      "heading": "South Auckland",
+      "body": "South Auckland offers affordable 24/7 gyms and a couple of premium options for those who prefer classes and specialist equipment.",
+      "list": [
+        "Anytime Fitness Manukau – $14.50 / week, $63 / month, 12‑month contract, $0 join fee, street parking.",
+        "Crunch Manukau – $39 / week, $169 / month, 12‑month contract, free on‑site parking.",
+        "Les Mills Papatoetoe – $30 / week, $130 / month, 12‑month contract, limited parking."
+      ]
+    },
+    {
+      "heading": "Commuter & 24/7 Gyms",
+      "body": "If you travel across the city or need flexible hours, look for gyms that operate 24/7 and are close to major transport hubs. Many offer key‑card access, free parking or discounted rates for off‑peak usage.",
+      "list": [
+        "Anytime Fitness – over 30 locations city‑wide, $15 / week, 12‑month contract, $0 join fee, street or lot parking.",
+        "Snap Fitness – 12 locations, $14 / week, month‑to‑month, $0 join fee, dedicated car parks at most sites.",
+        "Gymbox – 5 locations, $20 / week, 12‑month contract, $30 join fee, limited parking."
+      ],
       "cta": {
-        "text": "Find the best Auckland gym for you",
-        "url": "/compare/auckland-gyms",
+        "text": "Compare Auckland gyms now",
+        "url": "/compare/auckland",
         "affiliate": false
       }
     }
