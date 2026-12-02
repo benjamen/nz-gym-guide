@@ -1,116 +1,136 @@
 {
   "slug": "wellington-gym-guide-2026",
-  "short_title": "Wellington Gym Guide 2026",
+  "short_title": "Wellington Gyms 2026",
   "title": "Best Gyms in Wellington 2026 — CBD, Hutt Valley, and Kapiti",
-  "meta_desc": "Explore the best gyms in Wellington 2026 – from CBD premium clubs to Hutt Valley value hubs and Kapiti local gyms. Real prices, contracts, and Les Mills alternatives.",
-  "intro": "Wellington’s gym scene is split between high‑end boutique clubs in the CBD and community‑focused facilities in the Hutt Valley and Kapiti. Knowing the exact weekly cost and contract terms can save you hundreds a year.",
-  "updated": "November 2026",
+  "meta_desc": "Find the best gyms in Wellington 2026 – CBD, Hutt Valley and Kapiti. Compare prices, contracts and Les Mills alternatives to get the best value.",
+  "intro": "Wellington’s fitness scene is split between high‑end boutique studios and value‑focused chains. In 2026 the CBD still dominates with brand names, while the Hutt Valley and Kapiti offer cheaper contracts without sacrificing equipment.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
-      "heading": "Wellington gym landscape 2026",
-      "body": "The capital now hosts three clear tiers: premium chains (mainly Les Mills) in the city centre, mid‑range 24/7 gyms with limited classes, and low‑cost community clubs that focus on equipment. Most providers still require a 12‑month minimum contract with a $100 exit fee, though many allow three months of freeze per year."
+      "heading": "Wellington gym landscape in 2026",
+      "body": "The capital city hosts over 30 commercial gyms, ranging from 24/7 franchises to community‑run facilities. Memberships are usually offered on a weekly or monthly basis, with most chains locking you into a 12‑month contract for the lowest price. Les Mills remains the flagship brand in the CBD, but newer players are chipping away with lower fees and more flexible terms."
     },
     {
-      "heading": "CBD premium gyms",
+      "heading": "CBD gyms – what’s on offer",
       "list": [
-        "Les Mills Wellington – $49.95 /week, 12‑month contract, unlimited Les Mills classes, 24/7 access",
-        "Vigor Fitness Wellington – $12.95 /week, 12‑month contract, includes group classes (HIIT, Yoga)",
-        "Anytime Fitness Wellington Central – $13.99 /week, 12‑month contract, 24/7 access, 1 guest pass/month",
-        "Snap Fitness Te Aro – $10.95 /week, 12‑month contract, 24/7 access, no classes",
-        "The Gym Wellington (CBD) – $9.95 /week, 12‑month contract, equipment‑only"
+        "Les Mills Wellington Central – $30 /week, 12‑month contract, $5 join fee, unlimited classes and premium equipment.",
+        "Anytime Fitness Lambton Quay – $35 /week, 12‑month contract, $0 join fee, 24/7 access and free fitness app.",
+        "CityFitness Te Aro – $20 /week, 3‑month minimum, $10 join fee, basic cardio/strength area, no class access.",
+        "Snap Fitness Wellington – $33 /week, 12‑month contract, $5 join fee, 24/7 access, free personal training intro."
       ]
     },
     {
-      "heading": "Hutt Valley – value and community gyms",
+      "heading": "Hutt Valley – best value gyms",
       "list": [
-        "Les Mills Hutt City – $49.95 /week, 12‑month contract, all Les Mills classes",
-        "Anytime Fitness Lower Hutt – $13.99 /week, 12‑month contract, 24/7 access",
-        "Snap Fitness Upper Hutt – $10.95 /week, 12‑month contract, 24/7 access",
-        "The Gym Petone – $9.95 /week, 12‑month contract, equipment‑only",
-        "Fit4Life Hutt Valley – $15.00 /week, 12‑month contract, group classes + 10% off personal training"
+        "Burn Fitness Lower Hutt – $25 /week, 12‑month contract, $10 join fee, includes group classes (HIIT, Yoga).",
+        "Anytime Fitness Petone – $34 /week, 12‑month contract, $0 join fee, 24/7 access, child‑care available.",
+        "Snap Fitness Petone – $32 /week, 12‑month contract, $5 join fee, free weekly personal training session."
       ]
     },
     {
-      "heading": "Kapiti – local neighbourhood gyms",
+      "heading": "Kapiti – local choices",
       "list": [
-        "Les Mills Kapiti (Paraparaumu) – $49.95 /week, 12‑month contract, all classes",
-        "Anytime Fitness Kapiti – $13.99 /week, 12‑month contract, 24/7 access",
-        "The Gym Kapiti – $9.95 /week, 12‑month contract, equipment‑only",
-        "Kapiti Fitness Club – $12.00 /week, 12‑month contract, includes weekly group class"
+        "Anytime Fitness Paraparaumu – $34 /week, 12‑month contract, $0 join fee, 24/7 access, on‑site physiotherapy.",
+        "Kapiti Fitness (Kapiti Coast) – $22 /week, 6‑month contract, $10 join fee, includes unlimited group classes.",
+        "Kāpiti Gym – $28 /week, 12‑month contract, $5 join fee, family membership discounts available."
       ]
     },
     {
-      "heading": "Price comparison – weekly cost and contract terms",
+      "heading": "Price comparison",
       "table": {
         "headers": [
           "Gym",
           "Weekly price",
-          "Monthly estimate",
+          "Monthly price (est.)",
           "Contract length",
-          "Key features"
+          "Join fee"
         ],
         "rows": [
           [
-            "Les Mills Wellington (CBD)",
-            "$49.95",
-            "$216",
+            "Les Mills Wellington Central",
+            "$30",
+            "$120",
             "12 months",
-            "All Les Mills classes, 24/7 access"
+            "$5"
           ],
           [
-            "Anytime Fitness Wellington Central",
-            "$13.99",
-            "$61",
+            "Anytime Fitness Lambton Quay",
+            "$35",
+            "$140",
             "12 months",
-            "24/7 access, 1 guest pass/month"
+            "$0"
           ],
           [
-            "Snap Fitness Te Aro",
-            "$10.95",
-            "$47",
-            "12 months",
-            "24/7 access, no classes"
+            "CityFitness Te Aro",
+            "$20",
+            "$80",
+            "3 months minimum",
+            "$10"
           ],
           [
-            "The Gym Wellington",
-            "$9.95",
-            "$43",
+            "Snap Fitness Wellington",
+            "$33",
+            "$132",
             "12 months",
-            "Equipment‑only, no classes"
+            "$5"
           ],
           [
-            "Les Mills Hutt City",
-            "$49.95",
-            "$216",
+            "Burn Fitness Lower Hutt",
+            "$25",
+            "$100",
             "12 months",
-            "All Les Mills classes, 24/7 access"
+            "$10"
           ],
           [
-            "Fit4Life Hutt Valley",
-            "$15.00",
-            "$65",
+            "Anytime Fitness Petone",
+            "$34",
+            "$136",
             "12 months",
-            "Group classes + PT discount"
+            "$0"
+          ],
+          [
+            "Snap Fitness Petone",
+            "$32",
+            "$128",
+            "12 months",
+            "$5"
+          ],
+          [
+            "Anytime Fitness Paraparaumu",
+            "$34",
+            "$136",
+            "12 months",
+            "$0"
+          ],
+          [
+            "Kapiti Fitness",
+            "$22",
+            "$88",
+            "6 months",
+            "$10"
+          ],
+          [
+            "Kāpiti Gym",
+            "$28",
+            "$112",
+            "12 months",
+            "$5"
           ]
         ]
       }
     },
     {
-      "heading": "Les Mills vs alternatives – what’s the real difference",
-      "body": "Les Mills gyms charge a premium for a constantly refreshed class schedule (e.g., BODYCOMBAT, RPM, PIIT28) and world‑class instructors. Cheaper 24/7 gyms give you the same equipment but limited or no group sessions, meaning you’ll need to plan your own workouts.",
+      "heading": "Les Mills vs alternatives – which gives more bang for your buck",
       "list": [
-        "Class variety – Les Mills offers 30+ weekly classes; most alternatives offer 2‑4.",
-        "Cost – Les Mills averages $50 /week versus $10‑$14 for 24/7 gyms.",
-        "Flexibility – 24/7 gyms let you train any hour without a class slot.",
-        "Community – Les Mills cultivates a class‑based community; budget gyms rely on self‑motivation."
-      ]
-    },
-    {
-      "heading": "Find your best fit",
+        "Class variety: Les Mills offers 30+ boutique‑style classes weekly, but many Hutt Valley gyms include similar HIIT and Yoga sessions at no extra cost.",
+        "Equipment: All 24/7 franchises have comparable cardio and free‑weight ranges; Les Mills adds premium cardio (e.g., Technogym) which may justify the $5‑week price gap.",
+        "Contract flexibility: CityFitness and Kapiti Fitness provide 3‑ or 6‑month options, useful if you’re unsure about long‑term commitment.",
+        "Added perks: Anytime Fitness includes a free fitness app and child‑care, while Burn Fitness gives one free personal training session per month."
+      ],
       "cta": {
-        "text": "Compare Wellington gyms now",
-        "url": "/compare/",
+        "text": "Compare Wellington gyms side‑by‑side",
+        "url": "/compare/wellington",
         "affiliate": false
       }
     }
