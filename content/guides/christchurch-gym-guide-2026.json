@@ -1,107 +1,100 @@
 {
   "slug": "christchurch-gym-guide-2026",
-  "short_title": "Christchurch Gym Guide 2026",
+  "short_title": "Christchurch Gyms 2026 Guide",
   "title": "Best Gyms in Christchurch 2026 — Prices, Locations and Honest Reviews",
-  "meta_desc": "Discover the top Christchurch gyms in 2026, compare prices, contracts and locations, and get honest reviews to find the best value for you.",
-  "intro": "Christchurch’s gym scene has bounced back after the 2011 quake, with new facilities and fierce competition driving prices down. Here’s a no‑fluff breakdown of the city’s biggest players.",
-  "updated": "November 2026",
+  "meta_desc": "Discover the best Christchurch gyms in 2026. Compare prices, locations, 24/7 access and post‑quake upgrades to find real value for Kiwi fitness lovers.",
+  "intro": "Christchurch’s gym scene has bounced back stronger after the 2011 earthquake, with new facilities and fierce price competition. We break down where the bargains are and which gyms actually deliver on their promises.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
       "heading": "Christchurch Gym Market Overview",
-      "body": "The market now centres on three segments: large‑scale chains with multiple suburbs, boutique 24/7 gyms, and community‑run facilities rebuilt after the 2011 earthquake. Membership fees range from $13 to $20 per week, with most chains offering discounts for students and families."
+      "body": "The city hosts over 30 commercial gyms ranging from budget 24/7 chains to premium boutique studios. Memberships now average $25‑$45 per week, and most operators require a 12‑month contract with a modest joining fee that’s often waived for online sign‑ups."
     },
     {
-      "heading": "City Fitness – The Local Giant",
+      "heading": "CityFitness – The Market Leader",
+      "body": "CityFitness dominates with nine locations across the city, offering large floor spaces, group classes, and 24/7 access at a competitive price.",
       "list": [
-        "City Fitness – Riccarton (120 Riccarton Rd)",
-        "City Fitness – Addington (41 Cashel St)",
-        "City Fitness – Hornby (49 Main Rd)",
-        "City Fitness – Northlands (1 Northlands Blvd)",
-        "Standard membership: $15 / week or $65 / month, 12‑month contract, $0 join‑up fee",
-        "Premium membership (includes free classes): $20 / week or $85 / month"
-      ],
-      "cta": {
-        "text": "Compare City Fitness plans",
-        "url": "/compare/city-fitness-christchurch",
-        "affiliate": false
-      }
-    },
-    {
-      "heading": "24/7 Gyms for the Night Owl",
-      "list": [
-        "Anytime Fitness – 13 Colombo St (24/7 access, $19.95 / week, $79 / month, 12‑month contract)",
-        "Snap Fitness – 154 Ferry Rd (24/7, $18.99 / week, $75 / month, month‑to‑month)",
-        "The Gym – 68 Ferry Rd (24/7, $12.95 / week, $50 / month, month‑to‑month, no contract)",
-        "Fit 4 Life – 77 Papanui Rd (24/7, $14.95 / week, $55 / month, 6‑month contract)"
+        "Riccarton (Main Street)",
+        "Hagley (Hagley Park Rd)",
+        "St Albans (St Albans Rd)",
+        "Fendalton (Beech St)",
+        "Lincoln (Lincoln Rd)",
+        "Sydenham (Kokonga Rd)",
+        "Northcote (Murray St)",
+        "Bishopdale (Bishopdale Rd)",
+        "Lyttelton (Port Road)"
       ]
     },
     {
-      "heading": "Post‑Quake Rebuilds and New Facilities",
-      "body": "Many suburbs saw older gyms demolished after the 2011 quake, replaced by modern, earthquake‑resistant spaces. City Fitness’s Riccarton club opened a brand‑new cardio zone in 2025, and Snap Fitness added a strength‑training wing in 2024 with reinforced steel framing."
+      "heading": "24/7 Gyms for Anytime Workouts",
+      "body": "If you need round‑the‑clock access, a few chains stand out:",
+      "list": [
+        "Anytime Fitness – Riccarton & Sumner (NZ$24.95 /week, 12‑month contract)",
+        "Crunch – Central City (NZ$34.99 /week, 12‑month contract, 24/7 access)",
+        "Gymbar – Cashmere (NZ$29.95 /week, month‑to‑month available)",
+        "Fitplus – Westgate (NZ$32.00 /week, 12‑month contract, 24/7 access)"
+      ]
     },
     {
-      "heading": "Price Comparison – Weekly & Monthly",
+      "heading": "Price Comparison",
       "table": {
         "headers": [
           "Gym",
-          "Membership Type",
-          "Weekly",
-          "Monthly",
-          "Contract Length"
+          "Weekly Price",
+          "Monthly Price",
+          "Contract Length",
+          "24/7 Access"
         ],
         "rows": [
           [
-            "City Fitness",
-            "Standard",
-            "$15",
-            "$65",
-            "12 months"
-          ],
-          [
-            "City Fitness",
-            "Premium",
-            "$20",
-            "$85",
-            "12 months"
+            "CityFitness (any location)",
+            "NZ$39.95",
+            "NZ$149",
+            "12 months",
+            "Yes"
           ],
           [
             "Anytime Fitness",
-            "Standard",
-            "$19.95",
-            "$79",
-            "12 months"
+            "NZ$24.95",
+            "NZ$79",
+            "12 months",
+            "Yes"
           ],
           [
-            "Snap Fitness",
-            "Standard",
-            "$18.99",
-            "$75",
-            "Month‑to‑month"
+            "Crunch",
+            "NZ$34.99",
+            "NZ$129",
+            "12 months",
+            "Yes"
           ],
           [
-            "The Gym",
-            "Standard",
-            "$12.95",
-            "$50",
-            "Month‑to‑month"
+            "Gymbar",
+            "NZ$29.95",
+            "NZ$119",
+            "Month‑to‑month",
+            "Yes"
           ],
           [
-            "Fit 4 Life",
-            "Standard",
-            "$14.95",
-            "$55",
-            "6 months"
+            "Fitplus",
+            "NZ$32.00",
+            "NZ$124",
+            "12 months",
+            "Yes"
           ]
         ]
       }
     },
     {
-      "heading": "Make Your Choice",
-      "body": "If you want the most locations and class variety, City Fitness is the clear leader. For unrestricted late‑night workouts, Snap Fitness and The Gym beat the price‑game. Check the fine print on contract exit fees before you sign.",
+      "heading": "Post‑Quake Rebuild and Facility Upgrades",
+      "body": "Most CityFitness sites were rebuilt after 2011 with earthquake‑resistant structures, modern locker rooms and upgraded cardio zones. Anytime Fitness’s newer Sumner venue opened in 2025 with a fully renovated strength area and improved ventilation, while Crunch added a rooftop HIIT deck in 2024."
+    },
+    {
+      "heading": "Find the Best Value for You",
+      "body": "Consider your budget, preferred class schedule, and whether 24/7 access matters. Use our comparison tool to see real‑time deals and filter gyms by location, price and contract type.",
       "cta": {
-        "text": "Find the best Christchurch gym for you",
-        "url": "/compare/",
+        "text": "Compare Christchurch gyms now",
+        "url": "/compare/christchurch",
         "affiliate": false
       }
     }
