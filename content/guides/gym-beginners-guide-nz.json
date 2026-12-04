@@ -1,97 +1,104 @@
 {
   "slug": "gym-beginners-guide-nz",
-  "short_title": "First Gym Guide NZ",
+  "short_title": "First Gym Guide",
   "title": "Joining a Gym for the First Time in NZ — What to Expect and How to Choose",
-  "meta_desc": "Learn what to expect when joining a gym for the first time in NZ, from trial passes and inductions to contracts and the best starter gyms.",
-  "intro": "Your first gym membership can feel overwhelming – there are dozens of chains, hidden fees, and a flood of promotional offers. This guide cuts through the noise with real prices and practical tips.",
-  "updated": "November 2026",
-  "reading_time": 6,
+  "meta_desc": "Learn what to expect, trial passes, induction sessions and avoid contract traps when joining a gym for the first time in NZ. Compare real prices now.",
+  "intro": "Your first gym membership can feel like a big commitment, but knowing exactly what’s on offer makes the decision easier. This guide walks you through the basics – from trial passes to contract fine print – so you get the best value from day one.",
+  "updated": "December 2026",
+  "reading_time": 7,
   "sections": [
     {
-      "heading": "What to Look for in Your First Gym",
+      "heading": "What to Look for in a First Gym",
       "list": [
-        "Location and opening hours – 24/7 access is common, but a gym near home or work saves commute time.",
-        "Equipment mix – enough free weights, cardio machines, and functional zones for beginners.",
-        "Class variety – introductory HIIT, yoga, or strength classes help build confidence.",
-        "Cleanliness and staff friendliness – a welcoming environment reduces intimidation.",
-        "Additional amenities – showers, lockers, and parking can affect your overall cost."
+        "Location and opening hours – aim for a club within 10‑15 minutes of home or work.",
+        "Equipment mix – cardio, free weights, functional zones and class studios that match your goals.",
+        "Member support – on‑site trainers, clean facilities and a friendly front desk.",
+        "Pricing transparency – clear weekly or monthly rates, no hidden fees.",
+        "Flexibility – ability to pause or cancel membership without steep penalties."
       ]
     },
     {
-      "heading": "Trial Passes – Test Before You Commit",
+      "heading": "Trial Passes and Introductory Offers",
+      "body": "Most chains let you test the waters with a short‑term pass. Read the fine print – some trials require a refundable deposit, others are fully free but limited to a few days.",
       "list": [
-        "7‑day free passes are standard at Les Mills, Anytime Fitness and Jetts.",
-        "3‑day $5 passes at Snap Fitness Auckland City – great for a quick feel.",
-        "No‑card required trial at Fitness First Wellington; just bring ID.",
-        "Ask about “bring a friend” days – you get two passes for the price of one."
+        "Les Mills – 7‑day trial for $9 refundable deposit (available at Westfield Auckland, Queens Wharf Wellington).",
+        "Anytime Fitness – 3‑day free trial, no deposit, any location (150+ clubs nationwide).",
+        "Snap Fitness – 7‑day trial with $10 refundable deposit (Auckland CBD, Hamilton).",
+        "Plus Fitness – Free 7‑day trial, sign‑up online and book a slot."
       ]
     },
     {
-      "heading": "Induction Sessions – Getting Started Safely",
-      "body": "Most NZ gyms include a free induction session with a qualified trainer. Expect a 30‑minute walkthrough of equipment, a basic movement screen, and a starter workout plan tailored to your goals. Bring your own shoes and a water bottle; the session is your chance to ask about class schedules and injury‑prevention tips."
+      "heading": "Induction Sessions – Getting the Most Out of Your First Week",
+      "body": "A proper induction shows you how to use equipment safely, sets up a starter program and answers any questions about class schedules.",
+      "list": [
+        "Les Mills – Free induction with any membership; 30‑minute gym tour + 15‑minute equipment demo.",
+        "Anytime Fitness – Free 45‑minute induction for new members; includes a personalised workout sheet.",
+        "Snap Fitness – One‑off $30 induction (optional) covering strength, cardio and mobility basics.",
+        "Plus Fitness – Free induction, plus a complimentary group class on your first day."
+      ]
     },
     {
-      "heading": "Contracts, Fees and Price Comparison",
+      "heading": "Avoid Over‑committing – Contract Tips",
+      "body": "A 12‑month contract can lock in a lower weekly rate, but make sure you can meet the terms. Look for pause options and clear exit fees.",
+      "list": [
+        "Check the minimum term – many gyms require 12 months for the cheapest weekly price.",
+        "Ask about a “pause” policy – most allow a 1‑month hold for medical or travel reasons, sometimes for a small fee.",
+        "Watch out for early‑termination charges – typical fees range from $99 to $199, depending on the brand.",
+        "Confirm if the advertised weekly rate is inclusive of GST and any admin fees."
+      ]
+    },
+    {
+      "heading": "Starter Gym Comparison – Prices & Terms",
       "table": {
         "headers": [
           "Gym",
-          "Weekly Price (Contract)",
-          "Monthly Price (No‑Contract)",
-          "Contract Length",
-          "Joining Fee"
+          "Weekly Price (12‑mo)",
+          "Weekly Price (month‑to‑month)",
+          "Trial Pass",
+          "Induction Cost",
+          "Key Locations"
         ],
         "rows": [
           [
-            "Les Mills (Auckland Central)",
-            "$15",
-            "$20",
-            "12 months (auto‑renew)",
-            "$0"
+            "Les Mills",
+            "$39/week (12‑mo)",
+            "$49/week (month‑to‑month)",
+            "7‑day trial $9 deposit",
+            "Free",
+            "Auckland, Wellington, Christchurch"
           ],
           [
-            "Anytime Fitness (Christchurch)",
-            "$20",
-            "$27",
-            "12 months",
-            "$30 (waivable with 3‑month commitment)"
+            "Anytime Fitness",
+            "$18/week (12‑mo)",
+            "$20/week (month‑to‑month)",
+            "3‑day free trial",
+            "Free",
+            "Nationwide (150+ clubs)"
           ],
           [
-            "Jetts (Wellington)",
-            "$15",
-            "$19",
-            "12 months",
-            "$0"
+            "Snap Fitness",
+            "$22/week (12‑mo)",
+            "$25/week (month‑to‑month)",
+            "7‑day trial $10 deposit",
+            "$30 one‑off",
+            "Auckland, Hamilton, Tauranga"
           ],
           [
-            "Snap Fitness (Hamilton)",
-            "$15",
-            "$18",
-            "12 months",
-            "$20"
-          ],
-          [
-            "Fitness First (Dunedin)",
-            "$18",
-            "$24",
-            "12 months",
-            "$0"
+            "Plus Fitness",
+            "$16/week (12‑mo)",
+            "$20/week (month‑to‑month)",
+            "Free 7‑day trial",
+            "Free",
+            "Auckland, Christchurch, Dunedin"
           ]
         ]
       }
     },
     {
-      "heading": "Best Starter Gyms for Newbies",
-      "list": [
-        "Les Mills – low joining fee, strong beginner class schedule, 7‑day free trial.",
-        "Jetts – affordable $15 week contract, 24/7 access, free induction.",
-        "Anytime Fitness – nationwide key card, good cardio area, frequent promotional discounts.",
-        "Snap Fitness – friendly staff, plenty of free weights, $5‑day trial for first‑timers."
-      ]
-    },
-    {
       "heading": "Take the Next Step",
+      "body": "Now that you know what to look for, compare the real prices and contract details side‑by‑side to pick the best starter gym for your lifestyle.",
       "cta": {
-        "text": "Compare NZ gyms side‑by‑side",
+        "text": "Compare gyms now",
         "url": "/compare/",
         "affiliate": false
       }
