@@ -2,71 +2,62 @@
   "slug": "les-mills-vs-city-fitness-nz",
   "short_title": "Les Mills vs City Fitness Value",
   "title": "Les Mills vs City Fitness NZ — Which Is Better Value in 2026?",
-  "meta_desc": "Compare Les Mills and City Fitness NZ in 2026: pricing, contracts, facilities, class quality and city coverage to find the best gym value for Kiwi members.",
-  "intro": "Kiwi gym‑goers are hunting the best bang for their buck. In 2026 Les Mills and City Fitness sit at opposite ends of the price‑contract spectrum – let’s see which delivers true value.",
-  "updated": "November 2026",
+  "meta_desc": "Compare Les Mills and City Fitness NZ in 2026 – prices, contracts, facilities, classes and locations to find the best value gym for Kiwis.",
+  "intro": "Both Les Mills and City Fitness dominate the NZ market, but they charge very different rates for similar services. This guide breaks down the numbers and perks so you can see which chain offers more bang for your buck.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
       "heading": "Pricing Overview",
       "table": {
         "headers": [
-          "Membership Type",
-          "Les Mills (weekly)",
-          "City Fitness (weekly)"
+          "Gym",
+          "Weekly (No Contract)",
+          "Monthly (No Contract)",
+          "12‑Month Contract"
         ],
         "rows": [
           [
-            "Standard (gym + classes)",
-            "$29.95",
-            "$49.00"
+            "Les Mills",
+            "$20",
+            "$79",
+            "$15 per week"
           ],
           [
-            "Premium (all classes + personal training)",
-            "$49.95",
-            "$69.00"
-          ],
-          [
-            "Joining Fee",
-            "$5 (12‑month contract)",
-            "$0 (no lock‑in)"
-          ],
-          [
-            "Contract Length",
-            "12 months (auto‑renew)",
-            "Month‑to‑Month"
+            "City Fitness NZ",
+            "$22.95",
+            "$89.95",
+            "$18 per week"
           ]
         ]
       }
     },
     {
-      "heading": "Contract Terms & Commitment",
-      "body": "Les Mills requires a 12‑month minimum with an automatic renewal clause; early exit incurs a $100 break‑fee. City Fitness operates on a pure month‑to‑month basis, no joining fee, and a 14‑day cancellation window."
-    },
-    {
       "heading": "Facilities & Equipment",
       "list": [
-        "24/7 access (premium Les Mills only)",
-        "Dedicated functional training zones",
-        "Indoor pools – Wellington City Fitness only",
-        "Sauna & steam rooms – Les Mills Auckland clubs",
-        "Kids’ drop‑in area – City Fitness Auckland locations",
-        "Free Wi‑Fi and app‑controlled check‑in"
+        "Les Mills: 24/7 access, 300+ cardio machines, free weights, functional training zone, sauna & steam (selected clubs).",
+        "City Fitness NZ: 24/7 access, 250+ cardio machines, full weight area, dedicated HIIT studios, kids’ play area in most sites."
       ]
     },
     {
-      "heading": "Group Fitness Class Quality",
-      "body": "Both brands run the full Les Mills programme (BODYPUMP, RPM, BODYCOMBAT, etc.). Les Mills clubs hire instructors with an average of 5+ years experience and offer smaller class sizes (max 20). City Fitness uses a mixed‑model: Les Mills classes plus in‑house formats, but classes can reach 30 participants, leading to a slightly diluted experience."
+      "heading": "Group Classes & Les Mills Programs",
+      "list": [
+        "Les Mills: All clubs run the full Les Mills programme (BODYPUMP, BODYCOMBAT, RPM, etc.) included in membership.",
+        "City Fitness NZ: Offers a mix of in‑house classes (Zumba, HIIT, yoga) and a limited selection of Les Mills classes for an extra $5 per session."
+      ]
     },
     {
-      "heading": "Cities Covered",
-      "body": "Les Mills operates clubs in Auckland (Mount Eden, Ponsonby), Hamilton, Wellington, and Christchurch. City Fitness has a larger footprint in Auckland (Mt Eden, New Lynn, Manukau, Westgate) and also in Wellington; a Christchurch site is slated for early 2027."
+      "heading": "Contract Terms & Cancellation",
+      "body": "Les Mills usually offers a no‑contract option with a $1 enrolment fee, or a 12‑month contract that reduces weekly cost by $5. Early termination incurs a $100 exit fee. City Fitness NZ provides a 12‑month contract at a reduced rate and a month‑to‑month plan with a $75 start‑up fee. Both chains require 30‑day written notice to cancel."
     },
     {
-      "heading": "Which Offers Better Value?",
-      "body": "If you prefer a low‑cost entry point and no long‑term commitment, City Fitness wins on flexibility. For members who value premium facilities, smaller class sizes and a proven Les Mills instructor base, Les Mills delivers higher per‑dollar quality despite the contract.",
+      "heading": "Coverage & Location Footprint",
+      "list": [
+        "Les Mills: 42 clubs across Auckland, Wellington, Christchurch, Hamilton, Tauranga and Dunedin.",
+        "City Fitness NZ: 38 clubs covering the same major cities plus smaller towns like Palmerston North, Rotorua and Nelson."
+      ],
       "cta": {
-        "text": "Compare Les Mills and City Fitness side‑by‑side",
+        "text": "See a side‑by‑side gym comparison",
         "url": "/compare/les-mills-vs-city-fitness",
         "affiliate": false
       }
