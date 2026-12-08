@@ -1,88 +1,89 @@
 {
   "slug": "gym-classes-vs-weights-nz",
-  "short_title": "Classes or Weights – NZ Guide",
+  "short_title": "Classes vs Weights: NZ Guide",
   "title": "Group Classes vs Weights — Which Gym Type Is Right for You in NZ?",
-  "meta_desc": "Compare group‑class gyms and weight‑focused gyms in NZ – costs, contracts, personality fit and hybrid options like ClassPass. Find the right fit.",
-  "intro": "Whether you thrive on high‑energy classes or prefer solo strength sessions, the right gym can save you money and keep you motivated. This guide breaks down personality fit, goals, social vibe and real NZ pricing.",
-  "updated": "November 2026",
+  "meta_desc": "Find out if group classes or weight rooms suit your NZ fitness style, goals and budget. Real prices, contracts, locations and ClassPass options.",
+  "intro": "New Zealanders love a good bargain – and a good workout. Whether you thrive on the buzz of a spin class or the quiet of the free‑weights area, the right gym can save you money and keep you motivated.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
-      "heading": "Personality Types & Motivation",
-      "body": "Extroverted, schedule‑driven people often enjoy the structure and community of group classes, while introverts or self‑directed lifters usually prefer the freedom of a weights‑only floor. If you need a trainer’s cue or music to push you, classes win; if you value quiet focus, a weight‑centric gym is a better match."
+      "heading": "Fitness Personality Types",
+      "body": "If you feed off crowd energy, high‑energy group classes will keep you coming back. If you prefer a focused, solo routine, a weight‑room‑centric gym lets you set your own tempo. The New Zealand market reflects this split: boutique studios such as F45 Training (15 locations) cater to the social‑but‑goal‑driven crowd, while chains like Anytime Fitness (30+ sites) serve the self‑guided lifter."
     },
     {
-      "heading": "Goal Alignment – Strength vs Cardio",
-      "body": "Group‑class programs like Les Mills, F45 or Jetts HIIT target cardiovascular fitness, flexibility and functional movement, ideal for weight loss or sport‑specific conditioning. Dedicated weight rooms at Anytime Fitness, Snap Fitness or CityFitness let you program progressive overload, perfect for building muscle, improving bone density, or mastering lifts."
-    },
-    {
-      "heading": "Social Factor & Community",
+      "heading": "What You Want to Achieve",
       "list": [
-        "Classes create built‑in accountability – you’re less likely to skip a session when the whole class is counting on you.",
-        "Weight‑only gyms often host smaller community events (e.g., power‑lifting meet‑ups) but daily interaction is optional.",
-        "Hybrid gyms (e.g., Anytime Fitness) offer both, letting you switch between a class and a solo session as your mood changes."
+        "Weight loss – high‑intensity classes burn calories fast.",
+        "Muscle gain – progressive overload in a weight‑room is key.",
+        "Mobility & rehab – low‑impact group sessions (e.g., Yoga) offer guided progression.",
+        "Performance – sport‑specific classes (e.g., Les Mills GRIT) complement strength work."
       ]
     },
     {
-      "heading": "Cost per Session – Real NZ Prices",
+      "heading": "Price Comparison – Per Session Cost",
       "table": {
         "headers": [
-          "Gym",
-          "Type",
-          "Monthly Cost",
-          "Contract",
-          "Included Classes"
+          "Gym/Studio",
+          "Membership Type",
+          "Weekly Cost (NZD)",
+          "Avg Sessions/Week",
+          "Cost per Session (NZD)"
         ],
         "rows": [
           [
-            "Les Mills",
-            "Group‑class",
-            "NZ$89 (12‑month)",
-            "12‑month",
-            "Unlimited Les Mills classes"
+            "Anytime Fitness",
+            "Standard (weights only)",
+            "$15",
+            "4",
+            "$3.75"
+          ],
+          [
+            "Plus Fitness",
+            "All‑access (weights + classes)",
+            "$19.95",
+            "4",
+            "$5.00"
           ],
           [
             "F45 Training",
-            "Group‑class",
-            "NZ$149 (12‑month)",
-            "12‑month",
-            "Unlimited F45 sessions"
+            "Unlimited classes",
+            "$199/month (~$49/week)",
+            "5",
+            "$9.80"
           ],
           [
-            "Anytime Fitness",
-            "Weights + Classes",
-            "NZ$79 (12‑month)",
-            "12‑month",
-            "Up to 4 group classes per month"
+            "Les Mills Studio",
+            "Drop‑in class",
+            "$30",
+            "1",
+            "$30.00"
           ],
           [
-            "Snap Fitness",
-            "Weights‑only",
-            "NZ$79 (no contract)",
-            "None",
-            "None – classes $10 each"
-          ],
-          [
-            "CityFitness",
-            "Hybrid",
-            "NZ$69 (12‑month)",
-            "12‑month",
-            "Unlimited CityFitness classes"
+            "ClassPass",
+            "3 credits/month ($35)",
+            "$35",
+            "3",
+            "$11.67"
           ]
         ]
-      },
-      "cta": {
-        "text": "Compare these gyms side‑by‑side",
-        "url": "/compare/",
-        "affiliate": false
       }
     },
     {
-      "heading": "Hybrid Solution: ClassPass",
-      "body": "ClassPass lets you sample any of the above gyms (and boutique studios) on a credit basis: NZ$30 for 5 credits, each class typically costs 2‑3 credits. This works well for people who want the social boost of classes but still need unrestricted weight‑room access on off‑days.",
+      "heading": "Social & Community Benefits",
+      "list": [
+        "Group classes build camaraderie and accountability.",
+        "Many NZ gyms host weekly challenges (e.g., Anytime Fitness’s 12‑month “Fit Club”).",
+        "Weight‑room members often form informal spot‑sharing circles, especially in smaller town locations.",
+        "Hybrid memberships (e.g., Plus Fitness) give you both community classes and solo lifting time."
+      ]
+    },
+    {
+      "heading": "Hybrid Solution – ClassPass",
+      "body": "ClassPass lets you dip into any participating studio – from Les Mills spin rooms in Auckland to boutique yoga hubs in Wellington – for a flat monthly fee. It’s perfect for Kiwis who can’t commit to a single contract but still want the social buzz of classes alongside occasional weight sessions at a local gym.",
       "cta": {
-        "text": "See ClassPass options in NZ",
-        "url": "/guides/classpass-nz/",
+        "text": "Compare NZ gyms and see if ClassPass fits your budget",
+        "url": "/compare/",
         "affiliate": false
       }
     }
