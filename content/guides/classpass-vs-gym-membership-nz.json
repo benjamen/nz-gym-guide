@@ -1,109 +1,127 @@
 {
   "slug": "classpass-vs-gym-membership-nz",
-  "short_title": "ClassPass vs Traditional Gym Membership",
+  "short_title": "ClassPass vs Gym",
   "title": "ClassPass vs Gym Membership in NZ — Which Saves More Money?",
-  "meta_desc": "Compare ClassPass credit costs with NZ gym membership fees. Find out which option gives you the best value based on real prices and contracts.",
-  "intro": "Kiwis love flexibility, but does that flexibility come at a higher price? We break down ClassPass credit pricing versus standard gym contracts across New Zealand to see where the real savings lie.",
-  "updated": "November 2026",
+  "meta_desc": "Compare ClassPass credits vs typical NZ gym memberships. Find real prices, contract terms and see which option saves you money.",
+  "intro": "New Zealanders love variety, but does hopping between studios with ClassPass beat a straight‑forward gym contract? We break down the numbers so you can decide which gives you the best bang for your buck.",
+  "updated": "December 2026",
   "reading_time": 7,
   "sections": [
     {
-      "heading": "What is ClassPass and how the credit system works",
-      "body": "ClassPass sells a monthly bundle of credits that you trade for classes, studio time, or specialised sessions. Each activity costs a set number of credits – usually 1 credit for a standard group class, 2‑3 credits for premium or longer workshops. Unused credits roll over for up to three months, giving you a safety net if you miss a week."
+      "heading": "How ClassPass Credits Work",
+      "body": "Each month you purchase a credit bundle. Studios set the credit cost per class – usually 1 credit for a standard 45‑minute class, 2 credits for a high‑intensity or specialty session, and up to 4 credits for premium workshops.",
+      "list": [
+        "1 credit ≈ $15‑$20 per class",
+        "2 credits ≈ $30‑$40 per class",
+        "3‑4 credits ≈ $45‑$80 for elite workshops"
+      ]
     },
     {
-      "heading": "ClassPass pricing in New Zealand",
+      "heading": "ClassPass Pricing in NZ",
       "table": {
         "headers": [
+          "Package",
           "Credits",
           "Monthly Cost (NZD)",
           "Cost per Credit"
         ],
         "rows": [
           [
+            "Starter",
+            "4",
+            "$19",
+            "$4.75"
+          ],
+          [
+            "Basic",
             "8",
             "$39",
             "$4.88"
           ],
           [
-            "15",
-            "$69",
-            "$4.60"
+            "Standard",
+            "12",
+            "$59",
+            "$4.92"
           ],
           [
-            "30",
-            "$119",
-            "$3.97"
+            "Premium",
+            "20",
+            "$79",
+            "$3.95"
           ]
         ]
       }
     },
     {
-      "heading": "Typical New Zealand gym membership rates",
+      "heading": "Gym Membership Prices Across NZ",
+      "list": [
+        "Anytime Fitness – $69 /month (12‑month contract) or $79 /month no contract; unlimited access to 250+ locations.",
+        "Snap Fitness – $59 /month (12‑month) or $69 /month no contract; 24/7 access, 30‑day free trial.",
+        "24/7 Fitness – $25 /week (no lock‑in) or $85 /month (12‑month) for unlimited classes and cardio.",
+        "Plus Fitness – $12.50 /week (no contract) – unlimited gym, group classes, and 5‑day guest passes.",
+        "Les Mills 360 – $69 /week (12‑month) – includes all Les Mills classes and boutique studio access."
+      ]
+    },
+    {
+      "heading": "Cost Comparison – 3 Classes per Week",
       "table": {
         "headers": [
-          "Gym",
-          "Weekly Cost (NZD)",
+          "Option",
           "Monthly Cost (NZD)",
-          "Contract Length"
+          "Annual Cost (NZD)"
         ],
         "rows": [
           [
-            "Les Mills",
-            "$70",
-            "$303",
-            "12 months"
+            "ClassPass (Standard 12‑credit pack – 3×1‑credit classes)",
+            "$59",
+            "$708"
           ],
           [
-            "Anytime Fitness",
-            "$20",
-            "$87",
-            "12 months"
+            "Anytime Fitness (12‑month contract)",
+            "$69",
+            "$828"
           ],
           [
-            "Jetts",
-            "$15",
-            "$65",
-            "12 months"
+            "Snap Fitness (12‑month contract)",
+            "$59",
+            "$708"
           ],
           [
-            "Snap Fitness",
-            "$20",
-            "$87",
-            "12 months"
+            "24/7 Fitness (weekly plan)",
+            "$100",
+            "$1,200"
           ],
           [
-            "Fitness First",
-            "$90",
-            "$390",
-            "No contract"
+            "Plus Fitness (weekly plan)",
+            "$50",
+            "$600"
           ]
         ]
       }
     },
     {
-      "heading": "When ClassPass gives you the best value",
+      "heading": "Best Scenarios for Using ClassPass",
       "list": [
-        "You work out 1‑2 times a week and want to sample different studios.",
-        "You travel between Auckland, Wellington, and Christchurch and need access to multiple locations.",
-        "You prefer boutique classes (e.g., HIIT, Pilates, boxing) that charge extra credits but fit your schedule.",
-        "You’re unsure which type of workout you’ll stick with and want to try before committing."
+        "You travel between Auckland, Wellington and Christchurch and need studio access in each city.",
+        "You want to trial 5‑7 different boutique studios before committing.",
+        "Your workout schedule is irregular – 1‑2 classes some weeks, 4‑5 others.",
+        "You enjoy premium workshops that cost $60‑$80 at a single studio."
       ]
     },
     {
-      "heading": "When a dedicated membership wins",
+      "heading": "When a Traditional Gym Is Cheaper",
       "list": [
-        "You hit the gym 4+ times a week – a weekly $15‑$20 membership becomes cheaper than buying credits.",
-        "You need 24/7 access to equipment (e.g., weight rooms, cardio machines) that boutique studios don’t always offer.",
-        "You prefer a single location with locker rooms, showers, and on‑site personal trainers.",
-        "You’re comfortable signing a 12‑month contract to lock in a lower weekly rate."
+        "You attend the gym 5+ times a week, especially for cardio and strength work.",
+        "You use the same facility for both classes and weight rooms.",
+        "You need 24/7 access for early‑morning or late‑night sessions.",
+        "You prefer a single membership fee with no per‑class credit calculations."
       ]
     },
     {
-      "heading": "Bottom line: Which saves more money?",
-      "body": "If your workout frequency is low or you love hopping between studios, ClassPass can be cheaper – especially with the 30‑credit bundle at $119, which covers up to 15 standard classes a month. However, anyone exercising three or more times a week will see the per‑visit cost drop below $5 with a $15‑$20 weekly gym membership, making a traditional contract the clear winner.",
+      "heading": "Compare All Options Now",
       "cta": {
-        "text": "Compare all NZ gyms side‑by‑side",
+        "text": "Find the cheapest plan for your lifestyle",
         "url": "/compare/",
         "affiliate": false
       }
