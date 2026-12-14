@@ -916,6 +916,33 @@
 
   
 
+  <!-- GA4 demand events: affiliate_click and generate_lead are key events in GA4 -->
+  <script>
+  (function(){
+    function ev(name, params){ if(window.gtag) gtag('event', name, Object.assign({transport_type:'beacon'}, params||{})); }
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[href]');
+      if(!a) return;
+      var href = a.getAttribute('href') || '';
+      if(/(^|\s)sponsored(\s|$)/.test(a.getAttribute('rel') || '')){
+        var host = ''; try { host = new URL(a.href, location.href).hostname; } catch(x){}
+        ev('affiliate_click', {link_url: a.href, link_domain: host, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+      } else if(href.indexOf('mailto:') === 0){
+        ev('contact_click', {page_path: location.pathname});
+      }
+    }, true);
+    document.addEventListener('submit', function(e){
+      var f = e.target;
+      if(!f || !f.id) return;
+      if(f.id === 'gym-alerts-form'){
+        ev('generate_lead', {method: 'gym_alert', page_path: location.pathname});
+      } else if(f.id === 'gym-review-form'){
+        ev('review_submit', {page_path: location.pathname});
+      }
+    }, true);
+  })();
+  </script>
+
   
 </body>
 </html>
